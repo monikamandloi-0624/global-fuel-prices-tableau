@@ -9,7 +9,6 @@ app/            Flask web app (embeds Tableau dashboard + story, SQL insights pa
 data/           Put the downloaded dataset CSV here
 scripts/        load_to_db.py  -> loads CSV into SQL database
 sql/            create-table script and analysis queries
-docs/           Tableau build guide, documentation draft, video script
 tableau/        Put your .twbx workbook here (optional)
 ```
 
