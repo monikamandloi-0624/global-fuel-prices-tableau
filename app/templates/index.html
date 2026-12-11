@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>Problem statement</h2>
+  <p>Fuel prices, taxes and subsidies differ sharply between countries. This project analyses
+  petrol, diesel and LPG prices, tax percentages and Brent crude oil prices across
+  <b>84 countries</b> and <b>7 regions</b> (2020 – 2026, 27,468 records) to help policy makers,
+  supply-chain managers and researchers make evidence-based decisions.</p>
+</section>
+<section class="grid">
+  <a class="tile" href="{{ url_for('dashboard') }}"><h3>📊 Interactive Dashboard</h3><p>Maps, trends, tax analysis and filters.</p></a>
+  <a class="tile" href="{{ url_for('story') }}"><h3>📖 Data Story</h3><p>Seven scenes from problem to recommendations.</p></a>
+  <a class="tile" href="{{ url_for('insights') }}"><h3>🗄️ SQL Insights</h3><p>Live queries on the project database.</p></a>
+</section>
+<section class="card">
+  <h2>Who is this for?</h2>
+  <ul>
+    <li><b>Dr. Sarah Mitchell</b> – energy policy consultant comparing tax and subsidy policy.</li>
+    <li><b>Marcus Thompson</b> – supply-chain manager tracking regional price variation and trends.</li>
+    <li><b>Prof. Elena Rodriguez</b> – researcher studying income level vs. taxation and subsidies.</li>
+  </ul>
+</section>
+{% endblock %}

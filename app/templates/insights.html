@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}SQL Insights{% endblock %}
+{% block content %}
+<h2>SQL Insights</h2>
+{% if error %}<div class="card error">{{ error }}</div>{% endif %}
+{% for r in results %}
+<section class="card">
+  <h3>{{ r.title }}</h3>
+  <div class="scroll"><table>
+    <tr>{% for c in r.cols %}<th>{{ c }}</th>{% endfor %}</tr>
+    {% for row in r.rows %}<tr>{% for v in row %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}
+  </table></div>
+</section>
+{% endfor %}
+{% endblock %}
